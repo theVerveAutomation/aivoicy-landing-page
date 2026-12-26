@@ -4,6 +4,7 @@ import CallPanel from "@/components/CallPanel";
 import Control from "@/components/Control";
 import Directory from "@/components/Directory";
 import VoiceField from "@/components/VoiceField";
+import VoiceStage from "@/components/VoiceStage";
 import { Cta, Faq } from "@/components/Bits";
 import { agents, agentBySlug } from "@/data/agents";
 import { industries } from "@/data/industries";
@@ -31,6 +32,12 @@ export default function Home() {
         </div>
         <VoiceField />
       </section>
+
+      <section className="navy people sec"><div className="wrap">
+        <div className="head"><h2>People call with a need. An agent takes it from there.</h2><p className="lede">Choose a caller and follow their voice to the agent that finishes the job.</p></div>
+        <VoiceStage />
+        <p className="foot">Example calls, for illustration.</p>
+      </div></section>
 
       <section className="sec"><div className="wrap">
         <div className="head"><h2>{agents.length} agents, eight departments</h2><p className="lede">Start with the one that would help most this month. Each is set up around your own rules, words and software.</p></div>
