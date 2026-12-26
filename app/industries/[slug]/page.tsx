@@ -21,7 +21,7 @@ export default async function Page({ params }: P) {
   return (<>
     <section className="phead"><div className="wrap">
       <Crumbs items={[["/", "Home"], ["/industries", "Industries"], [`/industries/${i.slug}`, i.name]]} />
-      <div className="grid"><div className="copy"><h1>{i.h1}</h1><p className="lede">{i.intro}</p><div className="btns"><Link className="btn p" href="/contact">Plan your agents</Link></div></div><CallPanel agents={list.slice(0, 3)} labels={list.slice(0, 3).map((a) => a.name.replace(/ Agent$/, ""))} /></div>
+      <div className="grid"><div className="copy"><h1>{i.h1}</h1><p className="lede">{i.intro}</p><div className="btns"><Link className="btn p" href="/contact">Plan your agents</Link></div></div><CallPanel agents={[{ ...list[0], name: i.demo.label, say: i.demo.say, reply: i.demo.reply, acts: i.demo.acts }]} /></div>
     </div></section>
     <section className="sec"><div className="wrap two">
       <div><h2>Calls to hand over first</h2><ul className="ticks">{i.calls.map((c) => <li key={c}>{c}</li>)}</ul></div>
